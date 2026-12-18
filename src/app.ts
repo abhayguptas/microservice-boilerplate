@@ -11,6 +11,8 @@ const corsOptions: CorsOptions = {
   origin: process.env.CORS_WHITELIST?.split(','),
 };
 
+app.disable('x-powered-by');
+
 app.use(morgan('combined'));
 app.use(cors(corsOptions));
 app.use(express.json());
